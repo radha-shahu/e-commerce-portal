@@ -1,0 +1,55 @@
+// Navbar styles matching Figma design
+.navbar {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	background: #fff;
+	padding: 0 40px;
+	height: 100px;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+.navbar__logo {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+}
+
+.navbar__brand {
+	font-size: 1.7rem;
+	font-weight: 600;
+	color: #222;
+	letter-spacing: 0.5px;
+}
+
+.navbar__links {
+	display: flex;
+	gap: 40px;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+.navbar__links a {
+	text-decoration: none;
+	color: #222;
+	font-size: 1.1rem;
+	font-weight: 500;
+	transition: color 0.2s;
+}
+.navbar__links a:hover {
+	color: #b88e2f;
+}
+
+.navbar__icons {
+	display: flex;
+	align-items: center;
+	gap: 28px;
+}
+.navbar__icons img {
+	cursor: pointer;
+	filter: grayscale(0);
+	transition: filter 0.2s;
+}
+.navbar__icons img:hover {
+	filter: brightness(0.7);
+}

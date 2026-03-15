@@ -1,0 +1,30 @@
+  <section class="product-card-section">
+  <h2>Featured products</h2>
+<div class="product-cards-container">
+ 
+  <div *ngFor="let product of products" class="product-card">
+
+  <div class="product-image">
+    <img [src]="product.image" alt="product">
+  </div>
+
+  <div class="product-info">
+    <h3 class="title">{{ product.name }}</h3>
+
+    <p class="price">
+      {{ product.price | currency }}
+    </p>
+
+    <div class="rating">
+      ⭐⭐⭐⭐☆
+    </div>
+ <button class="add-btn"
+            (click)="addToCart(product)">
+      Add to Cart
+    </button>
+   <!-- <button (click)="addToCart(product)" class="add-btn">Add To Cart</button> -->
+  </div>
+
+  </div>
+</div>
+</section>
